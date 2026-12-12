@@ -1,0 +1,7 @@
+dados/
+resultados/
+publicacao/
+.venv/
+__pycache__/
+*.part
+resultados_analise.txt
